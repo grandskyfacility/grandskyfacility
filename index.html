@@ -3,250 +3,552 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Grand Sky Facility - Premium Facility Services</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-</head>
-<body class="font-poppins bg-gradient-to-br from-slate-900 via-blue-900 to-indigo-900 text-white overflow-x-hidden">
+    <title>GrandSky Facility & Management Services LLP</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-navy: #1b2b48;
+            --light-blue: #4278A6;
+            --primary-green: #7BA834;
+            --dark-green: #376C44;
+            --bg-light: #f8f9fa;
+            --text-dark: #333;
+            --text-light: #666;
+            --white: #ffffff;
+        }
 
-<!-- Navigation -->
-<nav class="fixed top-0 w-full bg-black/50 backdrop-blur-md z-50">
-    <div class="max-w-7xl mx-auto px-4">
-        <div class="flex justify-between items-center py-4">
-            <div class="text-2xl font-bold bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">
-                Grand Sky
-            </div>
-            <div class="hidden md:flex space-x-8">
-                <a href="#home" class="hover:text-blue-400 transition">Home</a>
-                <a href="#services" class="hover:text-blue-400 transition">Services</a>
-                <a href="#about" class="hover:text-blue-400 transition">About</a>
-                <a href="#contact" class="hover:text-blue-400 transition">Contact</a>
-            </div>
-            <button class="md:hidden">
-                <i class="fas fa-bars text-2xl"></i>
-            </button>
-        </div>
-    </div>
-</nav>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Montserrat', sans-serif;
+            scroll-behavior: smooth;
+        }
 
-<!-- Hero Section -->
-<section id="home" class="min-h-screen flex items-center justify-center pt-20">
-    <div class="max-w-7xl mx-auto px-4 text-center">
-        <div class="animate-fade-in-up">
-            <h1 class="text-6xl md:text-7xl font-bold bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-transparent mb-6">
-                Grand Sky Facility
-            </h1>
-            <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto opacity-90 leading-relaxed">
-                Premium facility management services with cutting-edge technology and unmatched reliability
-            </p>
-            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                <a href="#contact" class="bg-gradient-to-r from-blue-500 to-purple-600 hover:from-blue-600 hover:to-purple-700 px-12 py-4 rounded-full font-semibold text-lg shadow-2xl hover:shadow-blue-500/25 transition-all duration-300 transform hover:-translate-y-1">
-                    Get Quote Now
-                </a>
-                <a href="#services" class="border-2 border-white/30 hover:border-white/50 px-12 py-4 rounded-full font-semibold text-lg hover:bg-white/10 transition-all duration-300">
-                    Our Services
-                </a>
-            </div>
-        </div>
-    </div>
-    <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
-        <i class="fas fa-chevron-down text-2xl text-blue-400"></i>
-    </div>
-</section>
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
 
-<!-- Services Section -->
-<section id="services" class="py-32 bg-black/20">
-    <div class="max-w-7xl mx-auto px-4">
-        <div class="text-center mb-20">
-            <h2 class="text-5xl font-bold bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent mb-6">
-                Our Services
-            </h2>
-            <p class="text-xl opacity-90 max-w-2xl mx-auto">
-                Comprehensive facility solutions tailored to your needs
-            </p>
-        </div>
-        
-        <div class="grid md:grid-cols-3 gap-8">
-            <div class="group bg-white/5 backdrop-blur-md rounded-3xl p-10 hover:bg-white/10 transition-all duration-500 hover:scale-105 hover:-translate-y-4">
-                <div class="w-20 h-20 bg-gradient-to-r from-blue-500 to-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:rotate-12 transition-transform">
-                    <i class="fas fa-building text-2xl"></i>
-                </div>
-                <h3 class="text-2xl font-bold mb-4">Building Management</h3>
-                <p class="opacity-80 mb-6">Complete building maintenance, HVAC systems, electrical, and plumbing services.</p>
-                <div class="h-1 bg-gradient-to-r from-blue-500 to-purple-500 w-20 rounded-full group-hover:w-32 transition-all"></div>
-            </div>
-            
-            <div class="group bg-white/5 backdrop-blur-md rounded-3xl p-10 hover:bg-white/10 transition-all duration-500 hover:scale-105 hover:-translate-y-4">
-                <div class="w-20 h-20 bg-gradient-to-r from-green-500 to-green-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:rotate-12 transition-transform">
-                    <i class="fas fa-leaf text-2xl"></i>
-                </div>
-                <h3 class="text-2xl font-bold mb-4">Green Cleaning</h3>
-                <p class="opacity-80 mb-6">Eco-friendly cleaning solutions using sustainable products and methods.</p>
-                <div class="h-1 bg-gradient-to-r from-green-500 to-emerald-500 w-20 rounded-full group-hover:w-32 transition-all"></div>
-            </div>
-            
-            <div class="group bg-white/5 backdrop-blur-md rounded-3xl p-10 hover:bg-white/10 transition-all duration-500 hover:scale-105 hover:-translate-y-4">
-                <div class="w-20 h-20 bg-gradient-to-r from-purple-500 to-pink-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:rotate-12 transition-transform">
-                    <i class="fas fa-shield-alt text-2xl"></i>
-                </div>
-                <h3 class="text-2xl font-bold mb-4">Security Systems</h3>
-                <p class="opacity-80 mb-6">24/7 surveillance, access control, and advanced security technology integration.</p>
-                <div class="h-1 bg-gradient-to-r from-purple-500 to-pink-500 w-20 rounded-full group-hover:w-32 transition-all"></div>
-            </div>
-        </div>
-    </div>
-</section>
+        /* --- keyframes --- */
+        @keyframes slideDown {
+            from { transform: translateY(-100%); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes floatUpDown {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-12px); }
+        }
+        @keyframes pulse {
+            0%,100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
 
-<!-- About Section -->
-<section id="about" class="py-32">
-    <div class="max-w-7xl mx-auto px-4">
-        <div class="grid md:grid-cols-2 gap-16 items-center">
-            <div class="animate-fade-in-left">
-                <h2 class="text-5xl font-bold bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent mb-8">
-                    Why Choose Grand Sky?
-                </h2>
-                <div class="space-y-6">
-                    <div class="flex items-start space-x-4">
-                        <div class="w-10 h-10 bg-blue-500 rounded-xl flex items-center justify-center flex-shrink-0 mt-1">
-                            <i class="fas fa-check text-white"></i>
-                        </div>
-                        <div>
-                            <h4 class="font-semibold text-xl mb-2">24/7 Support</h4>
-                            <p class="opacity-80">Round-the-clock facility management and emergency response.</p>
-                        </div>
-                    </div>
-                    <div class="flex items-start space-x-4">
-                        <div class="w-10 h-10 bg-green-500 rounded-xl flex items-center justify-center flex-shrink-0 mt-1">
-                            <i class="fas fa-check text-white"></i>
-                        </div>
-                        <div>
-                            <h4 class="font-semibold text-xl mb-2">Certified Team</h4>
-                            <p class="opacity-80">Trained professionals with industry certifications and experience.</p>
-                        </div>
-                    </div>
-                    <div class="flex items-start space-x-4">
-                        <div class="w-10 h-10 bg-purple-500 rounded-xl flex items-center justify-center flex-shrink-0 mt-1">
-                            <i class="fas fa-check text-white"></i>
-                        </div>
-                        <div>
-                            <h4 class="font-semibold text-xl mb-2">Cost Savings</h4>
-                            <p class="opacity-80">Proven 25% cost reduction through efficient operations.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="animate-fade-in-right">
-                <div class="relative">
-                    <div class="absolute -inset-4 bg-gradient-to-r from-blue-500/20 to-purple-500/20 rounded-3xl blur-xl animate-pulse"></div>
-                    <div class="relative bg-white/5 backdrop-blur-xl rounded-3xl p-12 border border-white/20">
-                        <div class="text-center">
-                            <div class="text-6xl mb-6">🏢</div>
-                            <h3 class="text-3xl font-bold mb-4">500+</h3>
-                            <p class="opacity-80">Happy Clients</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
+        /* --- Navigation --- */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 5%;
+            animation: slideDown 0.7s ease;
+        }
 
-<!-- Contact Section -->
-<section id="contact" class="py-32 bg-black/20">
-    <div class="max-w-4xl mx-auto px-4">
-        <div class="text-center mb-20">
-            <h2 class="text-5xl font-bold bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent mb-6">
-                Ready to Get Started?
-            </h2>
-            <p class="text-xl opacity-90">
-                Contact us today for a free consultation and facility assessment
-            </p>
-        </div>
-        
-        <div class="grid md:grid-cols-2 gap-12">
-            <div>
-                <div class="space-y-6 mb-12">
-                    <div class="flex items-center space-x-4 p-6 bg-white/5 rounded-2xl">
-                        <div class="w-12 h-12 bg-blue-500 rounded-xl flex items-center justify-center">
-                            <i class="fas fa-phone text-xl"></i>
-                        </div>
-                        <div>
-                            <h4 class="font-semibold">Call Us</h4>
-                            <p>+1 (555) 123-4567</p>
-                        </div>
-                    </div>
-                    <div class="flex items-center space-x-4 p-6 bg-white/5 rounded-2xl">
-                        <div class="w-12 h-12 bg-green-500 rounded-xl flex items-center justify-center">
-                            <i class="fas fa-envelope text-xl"></i>
-                        </div>
-                        <div>
-                            <h4 class="font-semibold">Email</h4>
-                            <p>hello@grandskyfacility.com</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <form class="space-y-6">
-                <div class="grid md:grid-cols-2 gap-4">
-                    <input type="text" placeholder="Your Name" class="w-full p-4 bg-white/5 border border-white/20 rounded-2xl focus:border-blue-400 focus:outline-none transition">
-                    <input type="email" placeholder="Your Email" class="w-full p-4 bg-white/5 border border-white/20 rounded-2xl focus:border-blue-400 focus:outline-none transition">
-                </div>
-                <input type="text" placeholder="Subject" class="w-full p-4 bg-white/5 border border-white/20 rounded-2xl focus:border-blue-400 focus:outline-none transition">
-                <textarea rows="5" placeholder="Your Message" class="w-full p-4 bg-white/5 border border-white/20 rounded-2xl focus:border-blue-400 focus:outline-none transition resize-none"></textarea>
-                <button type="submit" class="w-full bg-gradient-to-r from-blue-500 to-purple-600 hover:from-blue-600 hover:to-purple-700 px-8 py-5 rounded-2xl font-semibold text-lg shadow-2xl hover:shadow-blue-500/25 transition-all duration-300 transform hover:-translate-y-1">
-                    Send Message
-                </button>
-            </form>
-        </div>
-    </div>
-</section>
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            text-decoration: none;
+        }
 
-<!-- Footer -->
-<footer class="py-12 border-t border-white/10">
-    <div class="max-w-7xl mx-auto px-4 text-center">
-        <div class="text-2xl font-bold bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent mb-4">
-            Grand Sky Facility
-        </div>
-        <p class="opacity-75 mb-6">&copy; 2024 Grand Sky Facility. All rights reserved.</p>
-        <div class="flex justify-center space-x-6 opacity-75">
-            <a href="#" class="hover:text-blue-400 transition"><i class="fab fa-facebook-f"></i></a>
-            <a href="#" class="hover:text-blue-400 transition"><i class="fab fa-twitter"></i></a>
-            <a href="#" class="hover:text-blue-400 transition"><i class="fab fa-linkedin-in"></i></a>
-            <a href="#" class="hover:text-blue-400 transition"><i class="fab fa-instagram"></i></a>
-        </div>
-    </div>
-</footer>
+        .logo-container img {
+            height: 60px;
+            width: auto;
+        }
 
-<script>
-    // Smooth scrolling
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function (e) {
-            e.preventDefault();
-            document.querySelector(this.getAttribute('href')).scrollIntoView({
-                behavior: 'smooth'
-            });
-        });
-    });
+        .logo-text h1 {
+            font-size: 1.5rem;
+            color: var(--primary-navy);
+            text-transform: uppercase;
+            font-weight: 700;
+            letter-spacing: 1px;
+            line-height: 1.1;
+        }
 
-    // Animate on scroll
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.style.opacity = '1';
-                entry.target.style.transform = 'translateY(0)';
+        .logo-text p {
+            font-size: 0.65rem;
+            color: var(--text-light);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--primary-navy);
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: color 0.3s ease, transform 0.3s ease;
+            opacity: 0;
+            animation: fadeInUp 0.6s ease forwards;
+        }
+
+        nav ul li:nth-child(1) a { animation-delay: 0.2s; }
+        nav ul li:nth-child(2) a { animation-delay: 0.35s; }
+        nav ul li:nth-child(3) a { animation-delay: 0.5s; }
+        nav ul li:nth-child(4) a { animation-delay: 0.65s; }
+
+        nav ul li a:hover {
+            color: var(--primary-green);
+            transform: translateY(-2px);
+        }
+
+        /* --- Hero Section --- */
+        #home {
+            padding: 160px 5% 100px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: linear-gradient(135deg, rgba(255,255,255,1) 0%, rgba(248,249,250,1) 100%);
+            min-height: 100vh;
+        }
+
+        .hero-content {
+            max-width: 600px;
+        }
+
+        .hero-content h2 {
+            font-size: 3rem;
+            color: var(--primary-navy);
+            margin-bottom: 20px;
+            line-height: 1.2;
+            opacity: 0;
+            animation: fadeInUp 0.8s ease 0.2s forwards;
+        }
+
+        .hero-content h2 span {
+            color: var(--primary-green);
+        }
+
+        .hero-content p {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            margin-bottom: 30px;
+            opacity: 0;
+            animation: fadeInUp 0.8s ease 0.4s forwards;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: var(--primary-green);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: background 0.3s ease, transform 0.2s ease;
+            border: none;
+            cursor: pointer;
+            opacity: 0;
+            animation: fadeInUp 0.8s ease 0.6s forwards, pulse 2.8s ease-in-out 1.2s infinite;
+        }
+
+        .btn:hover {
+            background-color: var(--dark-green);
+            transform: translateY(-2px);
+        }
+
+        .hero-image {
+            width: 45%;
+            height: 400px;
+            background: linear-gradient(135deg, var(--light-blue), var(--primary-green));
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+            text-align: center;
+            padding: 20px;
+            animation: floatUpDown 5s ease-in-out infinite;
+        }
+
+        /* --- Sections Common --- */
+        section {
+            padding: 80px 5%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+
+        .section-title.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .section-title h2 {
+            font-size: 2.2rem;
+            color: var(--primary-navy);
+            margin-bottom: 10px;
+        }
+
+        .section-title .underline {
+            width: 80px;
+            height: 4px;
+            background-color: var(--primary-green);
+            margin: 0 auto;
+            border-radius: 2px;
+        }
+
+        /* --- Services Section --- */
+        #services {
+            background-color: var(--white);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--bg-light);
+            padding: 40px 30px;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-bottom: 4px solid transparent;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.8s ease forwards;
+        }
+
+        .services-grid .service-card:nth-child(1) { animation-delay: 0.2s; }
+        .services-grid .service-card:nth-child(2) { animation-delay: 0.35s; }
+        .services-grid .service-card:nth-child(3) { animation-delay: 0.5s; }
+        .services-grid .service-card:nth-child(4) { animation-delay: 0.65s; }
+        .services-grid .service-card:nth-child(5) { animation-delay: 0.8s; }
+        .services-grid .service-card:nth-child(6) { animation-delay: 0.95s; }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+            border-bottom: 4px solid var(--primary-green);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            color: var(--light-blue);
+            margin-bottom: 20px;
+        }
+
+        .service-card h3 {
+            color: var(--primary-navy);
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        .service-card p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        /* --- Contact Section --- */
+        #contact {
+            background-color: var(--primary-navy);
+            color: var(--white);
+        }
+
+        #contact .section-title h2 {
+            color: var(--white);
+        }
+
+        .contact-container {
+            display: flex;
+            gap: 50px;
+            justify-content: space-between;
+        }
+
+        .contact-info, .contact-form {
+            flex: 1;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+
+        .contact-info.visible, .contact-form.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 25px;
+            gap: 15px;
+        }
+
+        .info-item i {
+            font-size: 1.5rem;
+            color: var(--primary-green);
+        }
+
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 20px;
+            border: none;
+            border-radius: 5px;
+            background-color: rgba(255,255,255,0.1);
+            color: var(--white);
+            font-family: inherit;
+        }
+
+        .contact-form input::placeholder, .contact-form textarea::placeholder {
+            color: #ccc;
+        }
+
+        .contact-form textarea {
+            height: 150px;
+            resize: none;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background-color: #0d1626;
+            color: #888;
+            text-align: center;
+            padding: 20px 5%;
+            font-size: 0.9rem;
+        }
+
+        /* --- Responsive Design --- */
+        @media (max-width: 768px) {
+            #home {
+                flex-direction: column;
+                text-align: center;
+                padding-top: 120px;
             }
-        });
-    });
 
-    document.querySelectorAll('.animate-fade-in-up, .animate-fade-in-left, .animate-fade-in-right').forEach(el => {
-        el.style.opacity = '0';
-        el.style.transform = 'translateY(30px)';
-        el.style.transition = 'all 0.6s ease';
-        observer.observe(el);
-    });
-</script>
+            .hero-image {
+                width: 100%;
+                margin-top: 50px;
+            }
 
+            .contact-container {
+                flex-direction: column;
+            }
+
+            nav ul {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#home" class="logo-container">
+            <img src="logo.jpeg" alt="GrandSky Logo">
+            <div class="logo-text">
+                <h1>GrandSky</h1>
+                <p>Facility And Management Services LLP</p>
+            </div>
+        </a>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+        <div class="hero-content">
+            <h2>Modern Solutions for your <span>Facility Needs</span></h2>
+            <p>Elevating standards through comprehensive, professional, and reliable facility management services tailored to your business environment.</p>
+            <a href="#contact" class="btn">Get a Quote</a>
+        </div>
+        <div class="home-highlights">
+            <div class="highlight-card reveal">
+                <i class="fa-solid fa-meteor"></i>
+                <h3>Instant Impact</h3>
+                <p>Cutting-edge facilities, rapid deployment, measurable results.</p>
+            </div>
+            <div class="highlight-card reveal">
+                <i class="fa-solid fa-shield"></i>
+                <h3>Safety First</h3>
+                <p>Industry-grade compliance and site safety with 24/7 monitoring.</p>
+            </div>
+            <div class="highlight-card reveal">
+                <i class="fa-solid fa-leaf"></i>
+                <h3>Sustainable Practices</h3>
+                <p>Eco-friendly processes that reduce waste and lower operating costs.</p>
+            </div>
+            <div class="highlight-card reveal">
+                <i class="fa-solid fa-hand-holding-heart"></i>
+                <h3>Client Delight</h3>
+                <p>Transparent communication, timely support, and trust-driven service.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="section-title">
+            <h2>Our Services</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fa-solid fa-broom service-icon"></i>
+                <h3>Housekeeping Services</h3>
+                <p>Maintaining pristine environments with trained professionals and industry-standard cleaning protocols.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-shield-halved service-icon"></i>
+                <h3>Security Guarding</h3>
+                <p>Ensuring the safety of your assets and personnel with vigilant, trained security personnel.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-bolt service-icon"></i>
+                <h3>MEP Maintenance</h3>
+                <p>Mechanical, Electrical, and Plumbing solutions to keep your building's infrastructure running smoothly.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-bug service-icon"></i>
+                <h3>Pest Control</h3>
+                <p>Comprehensive and safe pest management solutions to ensure a healthy working environment.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-solar-panel service-icon"></i>
+                <h3>Solar Power Solutions</h3>
+                <p>End-to-end solar installation and consultancy for residential and industrial properties to maximize energy efficiency.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-clipboard-check service-icon"></i>
+                <h3>Vendor Management</h3>
+                <p>Streamlining your operations by handling procurement and third-party contractor coordination.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" style="background-color: var(--bg-light);">
+        <div class="section-title">
+            <h2>Why Choose GrandSky?</h2>
+            <div class="underline"></div>
+        </div>
+        <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+            <p style="color: var(--text-light); font-size: 1.1rem; line-height: 1.8;">
+                At <strong>GrandSky Facility And Management Services LLP</strong>, we understand that a well-maintained facility is the backbone of any successful operation. We leverage modern management techniques, trained personnel, and strict safety standards to deliver unparalleled service. From general maintenance to specialized technical operations, we are your trusted partner in facility excellence.
+            </p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="section-title">
+            <h2>Get In Touch</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+                <p style="margin-bottom: 30px; color: #ccc;">Reach out to us to discuss your facility management requirements. We are ready to assist you.</p>
+                
+                <div class="info-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <h4>Our Office</h4>
+                        <p style="color: #ccc;">53-A, S/F Block-A, Keshoram Park, Bindapur, New Delhi, Delhi , 110059</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <div>
+                        <h4>Phone</h4>
+                        <p style="color: #ccc;">+91 9810092927</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p style="color: #ccc;">customer@grandskyfacility.com</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form">
+                <form action="#" method="POST">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <input type="text" placeholder="Subject" required>
+                    <textarea placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 GrandSky Facility And Management Services LLP. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const reveals = document.querySelectorAll('.reveal');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                } else {
+                    entry.target.classList.remove('active');
+                }
+            });
+        }, { threshold: 0.2 });
+        reveals.forEach((el) => observer.observe(el));
+
+        const sectionTitles = document.querySelectorAll('.section-title');
+        const sectionObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.3 });
+        sectionTitles.forEach((title) => sectionObserver.observe(title));
+
+        const contactParts = document.querySelectorAll('#contact .contact-info, #contact .contact-form');
+        const contactObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.3 });
+        contactParts.forEach((el) => contactObserver.observe(el));
+    </script>
 </body>
 </html>
